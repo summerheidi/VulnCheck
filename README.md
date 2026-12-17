@@ -24,24 +24,7 @@ All organisational records and environmental scenarios use **Wattlebird Air**, a
 
 ## Target architecture
 
-```mermaid
-flowchart TD
-    A[Approved source inputs] --> B[Durable event intake and raw evidence]
-    B --> C[Deterministic normalisation and matching]
-    C --> D[Structured intelligence and trusted enrichment]
-    C --> E[Selective local AI claim extraction]
-    E --> F[Evidence validation and claim review]
-    F --> D
-    D --> G[Deterministic applicability, exposure and policy]
-    G --> H[Existing finding and ticket reconciliation]
-    H --> I[Evidence-grounded recommendation draft]
-    I --> J[Human validation and action approval]
-    J --> K[Restricted ticket creation or update]
-    K --> L[Independent read-back and verification]
-    L --> M[Audit reconciliation and event archival]
-```
-
-This is the **target** architecture, not a representation of a fully integrated implementation. Structured input can bypass model inference when conventional processing is sufficient. Narrative intelligence may require model interpretation before policy assessment. The model is not authorised to execute database queries, commands, remediation or ticket actions.
+The architecture remains under evaluation and is not a fully integrated implementation. Structured input can bypass model inference when conventional processing is sufficient. Narrative intelligence may require model interpretation before policy assessment. The model is not authorised to execute database queries, commands, remediation or ticket actions.
 
 ## Project components
 
