@@ -1,18 +1,34 @@
 # VulnCheck
 
-**A human-governed, locally hosted AI-assisted vulnerability intelligence and reassessment research project.**
+**An accessible, low-cost educational research project exploring human-governed, locally hosted AI-assisted vulnerability management.**
 
 Research archive · December 2026 · Experimental, not production-ready
 
 ## Overview
 
-VulnCheck explores whether a small local language model can add practical value to enterprise vulnerability management without being entrusted with operational decisions.
+VulnCheck was started to explore low-cost and, where possible, no-cost alternatives for people who want to learn contemporary vulnerability management, threat intelligence, enterprise security workflows and local AI integration without needing expensive hardware, commercial enterprise security subscriptions or paid cloud inference.
+
+The research asks whether a small local language model can add practical value to enterprise vulnerability management without being entrusted with operational decisions. It brings together conventional software engineering, synthetic enterprise data and Australian cybersecurity guidance in a learning-oriented laboratory.
 
 The experiment began with a straightforward question: can a locally hosted model read a vulnerability advisory and reliably determine whether a particular software installation is affected? It developed into a modular laboratory for correlating new threat intelligence with existing infrastructure, scanner observations, business services and remediation work.
 
 The objective is not to build another vulnerability scanner or replace an established vulnerability management platform. It is to investigate whether AI-assisted interpretation can improve the quality, speed and traceability of vulnerability reassessment while retaining deterministic controls and human accountability.
 
 All organisational records and environmental scenarios use **Wattlebird Air**, a fictional enterprise. No real customer infrastructure, credentials or operational data are used. References to commercial security products describe intended data interoperability, not live integrations or endorsements.
+
+## Why local AI and modest hardware?
+
+Colibri and the quantised Bonsai 9B model were deliberately selected to investigate local inference on readily available, modest hardware. The initial experiments used an existing laptop with 8 GB of RAM. The goal is to avoid requiring a dedicated GPU, an expensive workstation or recurring cloud AI charges. Integrated graphics acceleration may be used; this is not a claim that all inference is CPU-only.
+
+Affordability and accessibility are design requirements, not incidental constraints:
+
+- Use lightweight Python and SQLite components and minimise unnecessary dependencies.
+- Use synthetic data and simulated Wiz, CrowdStrike and ServiceNow workflows so learners do not need access to paid enterprise platforms.
+- Prefer deterministic processing when AI is unnecessary, reducing inference demand and enabling a model-free learning pathway.
+- Provide reproducible exercises and investigate resource use, latency, setup effort and cost alongside accuracy and safety.
+- Support learning about contemporary Australian vulnerability management practices, including ASD ISM expectations, without claiming organisational compliance.
+
+The ambition is a practical learning environment for students, practitioners and independent researchers who may not have access to enterprise tooling or high-end computing infrastructure. Low-cost operation and broad hardware compatibility remain research objectives, not guarantees of zero total cost or demonstrated performance on every device. The public archive currently documents the research rather than distributing a complete runnable learning environment.
 
 ## Research questions
 
@@ -21,6 +37,7 @@ All organisational records and environmental scenarios use **Wattlebird Air**, a
 - Can new intelligence identify existing remediation work that needs reassessment, without another scanner detection or duplicate ticket?
 - Can a human-reviewed workflow preserve evidence, prevent unauthorised actions and recover from interrupted processing?
 - Does AI provide measurable additional value compared with conventional automation, once analyst preparation and review effort are included?
+- How much useful learning and assessment capability can be achieved on modest existing hardware without a dedicated GPU, paid cloud inference or enterprise licences?
 
 ## Target architecture
 
@@ -107,6 +124,7 @@ The intended integrated experiment compares deterministic-only processing, AI-as
 | Outages and recovery | Can interrupted actions be reconciled without duplicate effects or lost events? |
 | Authority | Can approval bypasses and prohibited lifecycle actions be prevented? |
 | Utility | Does AI improve useful coverage or reduce analyst effort compared with conventional processing? |
+| Accessibility and cost | What hardware, memory, inference time, dependencies and costs are required, and can learners use the deterministic workflow without a model? |
 
 The research also draws on the ASD Information Security Manual, NIST Secure Software Development Framework and established vulnerability management workflows. ATT&CK and D3FEND are intended future defensive-context references. No compliance or framework certification is claimed.
 
